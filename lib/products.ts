@@ -64,6 +64,7 @@ export const PRODUCTS: Product[] = [
     story:
       "まるいコインのような葉が、くるくると茎から広がります。ときどき鉢を回して、まんべんなく光を当てると形よく育ちます。",
     stock: 10,
+    image: "/images/products/pilea-m.jpg",
   },
   {
     id: "pachira-figure-s",
@@ -77,6 +78,7 @@ export const PRODUCTS: Product[] = [
     story:
       "小さなフィギュアをそえた、当店で植え込みのミニパキラ。デスクや窓辺に、ちいさな物語をどうぞ。",
     stock: 10,
+    image: "/images/products/pachira-figure-s.jpg",
   },
   {
     id: "gajumaru-figure-s",
@@ -90,6 +92,7 @@ export const PRODUCTS: Product[] = [
     story:
       "小さなフィギュアをそえた、当店で植え込みのミニガジュマル。ぷっくりした根もとで、フィギュアがひと休みしています。",
     stock: 10,
+    image: "/images/products/gajumaru-figure-s.jpg",
   },
   /* ---------- 2026-11 佐賀駅 追加入荷（6） ---------- */
   {
