@@ -168,7 +168,7 @@ export const LABEL_CSS = `
 .L11 .price{line-height:1;gap:.5mm}.L11 .price .n{font-size:13pt}.L11 .price .y{font-size:7pt}.L11 .price .t{font-size:4.6pt}
 .L11 .go{display:flex;align-items:center;justify-content:center;gap:.5mm;font-size:5.2pt;font-weight:500;color:var(--ink-d);white-space:nowrap}
 .L11 .go svg{width:2.4mm;height:2.4mm;fill:none;stroke:var(--ink-d);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.L11 .qr{width:11.6mm;height:11.6mm;margin-top:1.2mm}
+.L11 .qr{width:13.2mm;height:13.2mm;margin-top:1.1mm}
 .L11 .cap{font-size:4.3pt;line-height:1.35;color:var(--ink-2);margin-top:1.1mm}
 .L11 .cap .en{display:block;font-family:var(--en);font-size:3.8pt;color:var(--ink-3);letter-spacing:.1em;margin-top:.2mm}
 .L11 .sample{position:absolute;left:0;right:0;bottom:.3mm;margin:0;font-size:2.8pt}
