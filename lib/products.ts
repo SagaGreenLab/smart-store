@@ -24,6 +24,72 @@ export type Product = {
 };
 
 export const PRODUCTS: Product[] = [
+  /* ---------- 2026-12 佐賀駅 追加入荷（9）お正月 ---------- */
+  {
+    id: "philodendron",
+    name: "フィロデンドロン",
+    latin: "Philodendron",
+    price: 1480,
+    potSize: "鉢植え",
+    height: "—",
+    place: "明るい室内（レースカーテン越し）",
+    water: "土の表面が乾いたら たっぷり。冬はひかえめに",
+    story:
+      "つやのある葉が育つほど大きく広がる、熱帯生まれの観葉植物。寒さが苦手なので、冬は窓ぎわの冷えこみに気をつけてください。",
+    stock: 8,
+  },
+  {
+    id: "kokedama-davallia",
+    name: "苔玉ダバリア",
+    latin: "Davallia (Kokedama)",
+    price: 980,
+    potSize: "苔玉",
+    height: "—",
+    place: "明るい日陰・室内向き",
+    water: "苔玉が軽くなったら、バケツの水に5〜10分ひたす",
+    story:
+      "ころんとした苔玉から、ふさふさの根茎と細かな葉がのぞくダバリア。器や小皿にのせて、机の上で気軽に楽しめます。",
+    stock: 8,
+  },
+  {
+    id: "kuwazuimo",
+    name: "クワズイモ",
+    latin: "Alocasia odora",
+    price: 1180,
+    potSize: "鉢植え",
+    height: "—",
+    place: "明るい室内（直射日光はさける）",
+    water: "土の表面が乾いたら たっぷり。冬はひかえめに",
+    story:
+      "太い幹と、大きなハート形の葉が南国らしい存在感。寒さには弱いので、冬は10℃以上の部屋で育ててください。",
+    stock: 8,
+  },
+  {
+    id: "shimekazari-3480",
+    name: "しめ飾り",
+    latin: "Shimekazari",
+    price: 3480,
+    potSize: "お正月飾り",
+    height: "—",
+    place: "玄関・門まわり",
+    water: "水やりは不要です",
+    story:
+      "新しい年の神さまをお迎えする、お正月のしめ飾り。12月28日ごろまでに飾り、松の内が明けたら外すのが目安です。",
+    stock: 8,
+  },
+  {
+    id: "shimekazari-3680",
+    name: "しめ飾り",
+    latin: "Shimekazari",
+    price: 3680,
+    potSize: "お正月飾り",
+    height: "—",
+    place: "玄関・門まわり",
+    water: "水やりは不要です",
+    story:
+      "新しい年の神さまをお迎えする、お正月のしめ飾り。12月28日ごろまでに飾り、松の内が明けたら外すのが目安です。",
+    stock: 8,
+  },
   /* ---------- 2026-11 佐賀駅 追加入荷（8） ---------- */
   {
     id: "davallia",
