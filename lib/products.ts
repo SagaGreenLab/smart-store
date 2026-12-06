@@ -37,6 +37,7 @@ export const PRODUCTS: Product[] = [
     story:
       "鹿の角のように広がる葉がかっこいい、ビカクシダの仲間。根元の丸い貯水葉は茶色くなっても自然な姿なので、そのままで大丈夫です。冬は10℃以上の部屋で。",
     stock: 40,
+    image: "/images/products/platycerium.jpg",
   },
   /* ---------- 2026-12 佐賀駅 追加入荷（9）お正月 ---------- */
   {
@@ -51,6 +52,7 @@ export const PRODUCTS: Product[] = [
     story:
       "つやのある葉が育つほど大きく広がる、熱帯生まれの観葉植物。寒さが苦手なので、冬は窓ぎわの冷えこみに気をつけてください。",
     stock: 8,
+    image: "/images/products/philodendron.jpg",
   },
   {
     id: "kokedama-davallia",
@@ -64,6 +66,7 @@ export const PRODUCTS: Product[] = [
     story:
       "ころんとした苔玉から、ふさふさの根茎と細かな葉がのぞくダバリア。器や小皿にのせて、机の上で気軽に楽しめます。",
     stock: 8,
+    image: "/images/products/kokedama-davallia.jpg",
   },
   {
     id: "kuwazuimo",
@@ -77,6 +80,7 @@ export const PRODUCTS: Product[] = [
     story:
       "太い幹と、大きなハート形の葉が南国らしい存在感。寒さには弱いので、冬は10℃以上の部屋で育ててください。",
     stock: 8,
+    image: "/images/products/kuwazuimo.jpg",
   },
   {
     id: "shimekazari-3480",
@@ -187,6 +191,7 @@ export const PRODUCTS: Product[] = [
     story:
       "手のひらのような5枚の小さな葉が、つるに沿ってやさしく広がります。棚の上から垂らして飾るのもおすすめです。",
     stock: 10,
+    image: "/images/products/sugarvine-m.jpg",
   },
   {
     id: "mini-cactus",
@@ -213,6 +218,7 @@ export const PRODUCTS: Product[] = [
     story:
       "土のいらないエアプランツ。銀色の細い葉がふわふわと垂れ下がります。霧吹きのあとは、よく乾かしてあげてください。",
     stock: 10,
+    image: "/images/products/usneoides-m.jpg",
   },
   /* ---------- 2026-11 佐賀駅 追加入荷（5）クリスマス ---------- */
   {
