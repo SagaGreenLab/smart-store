@@ -244,6 +244,12 @@ export async function renderLabel(L, p, h) {
     case "L11": {
       // 品名・学名は幅（約19mm）に収まる大きさに自動で縮める。長い品名は「・」・スペース・「（」の前で改行する
       const lines = p.name.length > 9 ? p.name.replace("（", "\n（").split(/[・ \n]/).filter(Boolean) : [p.name];
+      // 3行になると下の案内文がはみ出すので、短い「（M）」などは前の行につなげる
+      while (lines.length > 2) {
+        const i = lines.findIndex((l, k) => k > 0 && l.startsWith("（") && (lines[k - 1] + l).length <= 8);
+        if (i < 0) break;
+        lines.splice(i - 1, 2, lines[i - 1] + lines[i]);
+      }
       const longest = Math.max(...lines.map((l) => l.length));
       const nmPt = Math.min(7.4, 19 / (longest * 0.3528)).toFixed(2);
       const laPt = Math.min(3.9, 19 / (p.latin.length * 0.3528 * 0.47)).toFixed(2);
