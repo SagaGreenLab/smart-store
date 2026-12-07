@@ -24,6 +24,20 @@ export type Product = {
 };
 
 export const PRODUCTS: Product[] = [
+  /* ---------- 2026-12 佐賀駅 追加入荷（11） ---------- */
+  {
+    id: "benjamin-baroque-m",
+    name: "ベンジャミン・バロック（M）",
+    latin: "Ficus benjamina 'Baroque'",
+    price: 1180,
+    potSize: "鉢植え",
+    height: "—",
+    place: "明るい室内（レースカーテン越し）",
+    water: "土の表面が乾いたら たっぷり。冬はひかえめに",
+    story:
+      "葉がくるんと丸まる、ちょっと変わったベンジャミン。置き場所を急に変えると葉を落としやすいので、気に入った場所に落ち着かせてあげてください。",
+    stock: 8,
+  },
   /* ---------- 2026-12 佐賀駅 追加入荷（10） ---------- */
   {
     id: "platycerium",
