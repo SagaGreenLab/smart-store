@@ -26,8 +26,21 @@ export type Product = {
 export const PRODUCTS: Product[] = [
   /* ---------- 2026-12 佐賀駅 追加入荷（11） ---------- */
   {
+    id: "nagi",
+    name: "ナギ",
+    latin: "Nageia nagi",
+    price: 1180,
+    potSize: "鉢植え",
+    height: "—",
+    place: "明るい室内〜半日陰。屋外でも育つ",
+    water: "土の表面が乾いたら たっぷり",
+    story:
+      "神社の御神木としても親しまれる縁起木。「凪（なぎ）」に通じることから、穏やかな毎日を願うお守りの木とされています。葉は縦にさけにくく、丈夫で育てやすい木です。",
+    stock: 8,
+  },
+  {
     id: "benjamin-baroque-m",
-    name: "ベンジャミン・バロック（M）",
+    name: "ベンジャミン・バロック",
     latin: "Ficus benjamina 'Baroque'",
     price: 1180,
     potSize: "鉢植え",
