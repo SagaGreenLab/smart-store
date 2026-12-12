@@ -121,7 +121,7 @@ function PaymentInner() {
 
   return (
     <main className="dg-wrap">
-      <ShopHeader />
+      <ShopHeader hideLine />
 
       <section className="dg-card dg-mt-1" style={{ textAlign: "center", padding: "26px 18px 28px" }}>
         <p className="dg-eyebrow" style={{ justifyContent: "center" }}>

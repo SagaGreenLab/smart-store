@@ -111,7 +111,23 @@ export const WarnIcon = ({ size = 16, className }: IconProps) => (
    ヘッダー・フッター
    --------------------------------------------------------------------------- */
 
-export function ShopHeader({ backHref }: { backHref?: string }) {
+/**
+ * ヘッダー
+ *
+ * 画面上部に貼り付く。無人店では店員に聞けないので、
+ * 「相談できる」入口だけはスクロール位置に関係なく出しておく。
+ * 掲出場所（JR佐賀駅）はここを譲り、各ページの見出しの下に置いている（PlaceLine）。
+ *
+ * hideLine: 決済中の画面だけ true。端末側に5分の制限があり、
+ * その最中にLINEアプリへ移られると決済が宙に浮くため、出さない。
+ */
+export function ShopHeader({
+  backHref,
+  hideLine,
+}: {
+  backHref?: string;
+  hideLine?: boolean;
+}) {
   return (
     <header className="dg-head">
       {backHref && (
@@ -129,9 +145,31 @@ export function ShopHeader({ backHref }: { backHref?: string }) {
         <img className="wordmark" src="/brand/wordmark_blue.png" alt="だいいちえんげいセンター" />
       </span>
 
-      <p className="dg-place">JR佐賀駅</p>
+      {hideLine ? (
+        <p className="dg-place">JR佐賀駅</p>
+      ) : (
+        <a
+          className="hd-line"
+          href={LINE_ADD_FRIEND_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3C6.9 3 2.8 6.3 2.8 10.4c0 3.6 3.1 6.6 7.3 7.3.3.1.7.2.8.5.1.3 0 .7 0 .9l-.1.8c0 .2-.2.9.8.5 1-.4 5.4-3.2 7.3-5.5 1.3-1.4 1.9-2.9 1.9-4.5C20.8 6.3 16.7 3 12 3z" />
+          </svg>
+          <span>LINEで相談する</span>
+        </a>
+      )}
     </header>
   );
+}
+
+/**
+ * 掲出場所。ヘッダーをLINE相談に譲ったぶん、見出しの直下に小さく置く。
+ * トップページは見出し自体が「JR佐賀駅の、ちいさな植物店。」なので使わない。
+ */
+export function PlaceLine({ center }: { center?: boolean }) {
+  return <p className={center ? "dg-place-line center" : "dg-place-line"}>JR佐賀駅</p>;
 }
 
 export function ShopFooter() {

@@ -8,6 +8,7 @@ import {
   DropIcon,
   PotIcon,
   PlantIcon,
+  PlaceLine,
 } from "@/components/Brand";
 import AddToCartButton from "./AddToCartButton";
 
@@ -57,6 +58,7 @@ export default async function ProductPage({
 
           <h1 className="dg-h1 lg dg-mt-3">{product.name}</h1>
           <p className="dg-sci">{product.latin}</p>
+          <PlaceLine />
 
           <hr className="dg-hr" />
 

@@ -7,7 +7,7 @@ import {
   getLastOrderSnapshot,
   getLastOrderServerSnapshot,
 } from "@/lib/cart";
-import { ShopHeader, ShopFooter } from "@/components/Brand";
+import { ShopHeader, ShopFooter, PlaceLine } from "@/components/Brand";
 import { LINE_ADD_FRIEND_URL as LINE_URL } from "@/lib/line";
 
 /** ④ お支払い完了 */
@@ -32,6 +32,7 @@ export default function CompletePage() {
 
         <h1 className="dg-h1 dg-mt-3">ありがとうございました</h1>
         <p className="dg-en center">Thank you</p>
+        <PlaceLine center />
 
         <p className="dg-body center dg-mt-3" style={{ fontSize: 14 }}>
           お支払いが完了しました。

@@ -20,6 +20,7 @@ import {
   NoCashAlert,
   Eyebrow,
   PlantIcon,
+  PlaceLine,
 } from "@/components/Brand";
 
 /**
@@ -139,6 +140,7 @@ export default function CartPage() {
       <div className="dg-mt-1">
         <h1 className="dg-h1">ご注文の確認</h1>
         <p className="dg-en">Your order</p>
+        <PlaceLine />
       </div>
 
       {items.length === 0 ? (
