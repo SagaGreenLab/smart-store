@@ -21,6 +21,7 @@ import {
   Eyebrow,
   PlantIcon,
   PlaceLine,
+  PlusIcon,
 } from "@/components/Brand";
 
 /**
@@ -217,6 +218,33 @@ export default function CartPage() {
                 <span className="tax">税込</span>
               </p>
             </div>
+          </section>
+
+          {/*
+            買い足しの導線
+
+            この画面には、ここまで「棚にもどる」出口が左上の小さな矢印しか
+            なかった。1鉢をカートに入れた人が2鉢目に進めず、そのまま
+            会計していたのは、残す場所が無かったからではなく導線が無かったから。
+
+            文言で「そのまま残ります」と言い切るのが本体。
+            カートが消えるのではないかと思うと、人は棚にもどらない。
+          */}
+          <section className="dg-card dg-mt-2 dg-more">
+            <Link href="/" className="dg-btn-outline">
+              <span className="row">
+                <PlusIcon size={16} />
+                もう1鉢、買い足す
+              </span>
+              <small>Add another plant</small>
+            </Link>
+
+            {/* 改行をそのまま書くと文の間に空白が入るので、<br /> で切る */}
+            <p className="dg-note">
+              いまの{count}点は、そのまま残ります。
+              <br />
+              棚にもどって、次の鉢のQRコードからも追加できます。
+            </p>
           </section>
 
           <div className="dg-mt-2">

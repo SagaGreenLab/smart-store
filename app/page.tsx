@@ -10,6 +10,7 @@ import {
   TerminalIcon,
   BagIcon,
 } from "@/components/Brand";
+import CartBar from "@/components/CartBar";
 
 /**
  * 商品一覧
@@ -50,6 +51,9 @@ export default function HomePage() {
   return (
     <main className="dg-wrap">
       <ShopHeader />
+
+      {/* 買い足しでここに来た人のもどり道。カートが空なら何も出ない */}
+      <CartBar />
 
       <section className="dg-card dg-mt-1" style={{ textAlign: "center", padding: "28px 18px 26px" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}

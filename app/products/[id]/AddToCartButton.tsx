@@ -1,8 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import Link from "next/link";
+import { useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
-import { addToCart } from "@/lib/cart";
+import {
+  addToCart,
+  cartCount,
+  subscribeCart,
+  getCartSnapshot,
+  getCartServerSnapshot,
+} from "@/lib/cart";
 import { NoCashAlert } from "@/components/Brand";
 
 /**
@@ -27,6 +34,13 @@ export default function AddToCartButton({
   const router = useRouter();
   const [quantity, setQuantity] = useState(1);
   const [busy, setBusy] = useState(false);
+
+  // 2鉢目でここに来た人に「1鉢目は残っている」と見せる。
+  // 無いと、棚にもどった時点でカートが消えたと思われる。
+  // SSR側は必ず0点（localStorage が無い）なので、初回HTMLには出ない。
+  const inCart = cartCount(
+    useSyncExternalStore(subscribeCart, getCartSnapshot, getCartServerSnapshot)
+  );
 
   const max = Math.max(1, Math.min(9, stock));
 
@@ -84,6 +98,15 @@ export default function AddToCartButton({
 
       {/* 画面下に固定。スクロールしても消えない */}
       <div className="dg-dock">
+        {inCart > 0 && (
+          <p className="dock-have">
+            <span>
+              カートに<b>{inCart}点</b>入っています
+            </span>
+            <Link href="/cart">カートを見る</Link>
+          </p>
+        )}
+
         <div className="dock-in">
           <p className="dg-price sm" aria-label={`合計 ${price * quantity}円 税込`}>
             <span className="n">¥{(price * quantity).toLocaleString()}</span>

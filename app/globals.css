@@ -235,6 +235,35 @@ body{
 }
 .dg-btn-outline small{font-family:var(--en);font-weight:300;font-size:10px;letter-spacing:.08em;color:var(--sub)}
 .dg-btn-outline:hover{border-color:var(--ink);background:rgba(30,75,156,.04)}
+/* ボタンの1行目にアイコンを並べる（親が縦積みなので、行だけ横に組む） */
+.dg-btn-outline .row{display:inline-flex;align-items:center;gap:7px}
+
+/* 買い足しの導線（カート画面）。「そのまま残ります」が本体なので中央に置く */
+.dg-more .dg-note{text-align:center}
+
+/*
+  「カートに N点」の帯（一覧ページ）
+
+  買い足しで一覧に出た人の、もどり道。カートが空のときは描かれない。
+  会計を急がせる帯ではないので、地色のまま、罫線だけで差をつける。
+*/
+.dg-cartbar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:8px;padding:11px 14px;border:1px solid var(--rule);border-radius:2px;
+  background:rgba(30,75,156,.04);color:var(--ink);text-decoration:none;
+}
+.dg-cartbar:hover{border-color:var(--ink)}
+.dg-cartbar .t{
+  display:flex;flex-direction:column;gap:2px;
+  font-family:var(--jp);font-size:12.5px;letter-spacing:.04em;line-height:1.5;
+}
+.dg-cartbar .t .l1{white-space:nowrap}
+.dg-cartbar .t b{font-weight:700}
+.dg-cartbar .t small{font-size:10.5px;letter-spacing:.06em;color:var(--sub)}
+.dg-cartbar .go{
+  display:flex;align-items:center;gap:3px;flex:none;
+  font-family:var(--jp);font-size:12px;font-weight:500;letter-spacing:.06em;white-space:nowrap;
+}
 .dg-btn-text{
   display:block;width:100%;padding:14px 0 0;border:0;background:none;cursor:pointer;
   font-family:var(--jp);font-size:13px;color:var(--sub);
@@ -272,8 +301,25 @@ body{
 .dg-dock .dock-in{max-width:390px;margin:0 auto;display:flex;align-items:center;gap:14px}
 .dg-dock .dg-price{flex:none}
 
-/* 固定バーにフッターが隠れないよう、ページ側に高さぶんの余白を足す */
-.dg-wrap.has-dock{padding-bottom:104px}
+/*
+  2鉢目でこの画面に来た人への「1鉢目は残っています」。
+  固定バーの中なので、行は1行に収め、折り返させない。
+*/
+.dg-dock .dock-have{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  max-width:390px;margin:0 auto 8px;padding-bottom:7px;
+  border-bottom:1px solid var(--rule-2);
+  font-size:11.5px;letter-spacing:.04em;color:var(--sub);white-space:nowrap;
+}
+.dg-dock .dock-have b{font-weight:700;color:var(--ink);margin:0 1px}
+.dg-dock .dock-have a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+
+/*
+  固定バーにフッターが隠れないよう、ページ側に高さぶんの余白を足す。
+  「カートに N点」の行（26px）が出たときでも足りる値にしておく。
+  出ていないときに余る分は、フッターより下の余白なので目に障らない。
+*/
+.dg-wrap.has-dock{padding-bottom:132px}
 
 /* --------------------------------------------------------------------------
    現金不可・エラー：唯一の二色目
