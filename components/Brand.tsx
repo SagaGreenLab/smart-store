@@ -51,6 +51,14 @@ export const PotIcon = ({ size = 17, className }: IconProps) => (
   </svg>
 );
 
+/** 買い足す */
+export const PlusIcon = ({ size = 17, className }: IconProps) => (
+  <svg {...svg(size, className)}>
+    <path d="M12 5v14" />
+    <path d="M5 12h14" />
+  </svg>
+);
+
 /** 植物（写真が無いときのプレースホルダ・サムネイル） */
 export const PlantIcon = ({ size = 28, className }: IconProps) => (
   <svg
