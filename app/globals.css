@@ -60,7 +60,14 @@ body{
 /* --------------------------------------------------------------------------
    ヘッダー：地色のまま。マーク＋手書きロゴタイプ、右に掲出場所
    -------------------------------------------------------------------------- */
-.dg-head{display:flex;align-items:center;gap:10px;height:56px}
+/* 画面上部に貼り付く。dg-wrap の左右padding(16px)を打ち消して、地色の帯を端まで伸ばす */
+.dg-head{
+  display:flex;align-items:center;gap:10px;height:56px;
+  position:sticky;top:0;z-index:30;
+  margin:0 -16px;padding:0 16px;
+  background:rgba(233,230,224,.93);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule-2);
+}
 .dg-head .back{
   width:36px;height:36px;margin-left:-9px;flex-shrink:0;
   display:flex;align-items:center;justify-content:center;color:var(--ink);
@@ -71,6 +78,21 @@ body{
 .dg-place{
   margin:0;font-size:10.5px;letter-spacing:.14em;color:var(--sub);white-space:nowrap;
 }
+
+/* ヘッダーのLINE相談。無人店の唯一の接客窓口なので、ここだけLINEの緑を使う */
+.hd-line{
+  display:flex;align-items:center;gap:5px;flex:none;
+  height:32px;padding:0 13px;border-radius:16px;white-space:nowrap;
+  background:#06C755;color:#fff;text-decoration:none;
+  font-family:var(--jp);font-size:12px;font-weight:500;letter-spacing:.08em;
+  box-shadow:0 1px 0 #05A647;
+}
+.hd-line:active{transform:translateY(1px);box-shadow:none}
+.hd-line svg{flex:none}
+
+/* 掲出場所を見出しの下に置く版（ヘッダーはLINE相談に譲った） */
+.dg-place-line{margin:9px 0 0;font-size:10.5px;letter-spacing:.14em;color:var(--sub)}
+.dg-place-line.center{text-align:center}
 
 /* --------------------------------------------------------------------------
    アイブロウ行：猫マーク＋和文＋英文。印刷物の全アイテムに共通する並び
